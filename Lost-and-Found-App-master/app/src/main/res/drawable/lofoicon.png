@@ -1,0 +1,70 @@
+<svg width="500" height="620" viewBox="0 0 500 620" xmlns="http://www.w3.org/2000/svg">
+  <title>Lost and Found Logo - Concept C</title>
+  <desc>Luggage tag logo for Lost and Found Android app in rose-mauve colour D9A7AB</desc>
+
+  <!-- Background (transparent) -->
+
+  <!-- Shadow/depth layer -->
+  <path d="M168 68 L168 242 L250 312 L332 242 L332 68 L258 20 Z"
+        fill="#C4979B" opacity="0.35"/>
+
+  <!-- Tag body -->
+  <path d="M158 60 L158 236 L250 306 L342 236 L342 60 L250 12 Z"
+        fill="#D9A7AB"/>
+
+  <!-- Tag inner -->
+  <path d="M172 70 L172 228 L250 290 L328 228 L328 70 L250 28 Z"
+        fill="#F0C8CB"/>
+
+  <!-- Tag hole -->
+  <circle cx="250" cy="28" r="14" fill="#7A4E52"/>
+  <circle cx="250" cy="28" r="7" fill="#EDD5D7"/>
+
+  <!-- Thread and needle -->
+  <path d="M244 15 Q220 -8 198 -20 Q175 -33 168 -50" fill="none" stroke="#7A4E52" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+  <ellipse cx="164" cy="-58" rx="5" ry="13" fill="#7A4E52" transform="rotate(-38 164 -58)"/>
+  <circle cx="158" cy="-65" r="3" fill="#F0C8CB"/>
+
+  <!-- Magnifying glass -->
+  <circle cx="228" cy="158" r="44" fill="none" stroke="#7A4E52" stroke-width="7"/>
+  <circle cx="228" cy="158" r="28" fill="#D9A7AB"/>
+  <line x1="215" y1="142" x2="223" y2="150" stroke="#F5DADC" stroke-width="4" stroke-linecap="round"/>
+  <line x1="262" y1="192" x2="292" y2="224" stroke="#7A4E52" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Checkmark badge -->
+  <circle cx="318" cy="192" r="26" fill="#7A4E52" stroke="#F0C8CB" stroke-width="3"/>
+  <polyline points="306,192 316,203 334,178" fill="none" stroke="#F5DADC" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Barcode lines at bottom of tag -->
+  <line x1="196" y1="264" x2="196" y2="278" stroke="#B07A7E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="205" y1="262" x2="205" y2="280" stroke="#B07A7E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="213" y1="263" x2="213" y2="279" stroke="#B07A7E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="220" y1="262" x2="220" y2="280" stroke="#B07A7E" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="227" y1="263" x2="227" y2="279" stroke="#B07A7E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="235" y1="262" x2="235" y2="280" stroke="#B07A7E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="242" y1="263" x2="242" y2="279" stroke="#B07A7E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="250" y1="262" x2="250" y2="280" stroke="#B07A7E" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="257" y1="263" x2="257" y2="279" stroke="#B07A7E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="265" y1="262" x2="265" y2="280" stroke="#B07A7E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="272" y1="263" x2="272" y2="279" stroke="#B07A7E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="280" y1="262" x2="280" y2="280" stroke="#B07A7E" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="287" y1="263" x2="287" y2="279" stroke="#B07A7E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="295" y1="262" x2="295" y2="280" stroke="#B07A7E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="302" y1="263" x2="302" y2="279" stroke="#B07A7E" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- App name -->
+  <text x="250" y="368"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+        font-size="34" font-weight="700" letter-spacing="3" fill="#7A4E52">LOST &amp; FOUND</text>
+
+  <!-- Rule -->
+  <line x1="80" y1="382" x2="420" y2="382" stroke="#D9A7AB" stroke-width="1.5"/>
+
+  <!-- Tagline -->
+  <text x="250" y="406"
+        text-anchor="middle"
+        font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+        font-size="11" font-weight="400" letter-spacing="5" fill="#B07A7E">TAG IT. TRACK IT. RECOVER IT.</text>
+
+</svg>

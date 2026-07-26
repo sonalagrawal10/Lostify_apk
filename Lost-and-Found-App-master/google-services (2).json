@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102216747560",
+    "project_id": "lostify-63f68",
+    "storage_bucket": "lostify-63f68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102216747560:android:a6a3d19c586338e965c31d",
+        "android_client_info": {
+          "package_name": "com.package.lostify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOjcYMr5dsOCflnKkBCFrxmLWT8nq4xgw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
